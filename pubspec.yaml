@@ -38,6 +38,7 @@ dependencies:
   intl: ^0.20.2
   supabase_flutter: ^2.12.4
   flutter_dotenv: ^6.0.1
+  shared_preferences: ^2.5.5
 
 dev_dependencies:
   flutter_test:
@@ -61,8 +62,9 @@ flutter:
   # the material Icons class.
   uses-material-design: true
   assets:
-    - assets/images/profile.png
-    - .env
+      - .env
+    # - assets/images/profile.png
+    
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see
